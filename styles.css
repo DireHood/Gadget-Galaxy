@@ -1,0 +1,250 @@
+
+/* 
+   Gadget Galaxy
+   Shared Website Stylesheet
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #17131F;
+    color: #F5F0FA;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background-color: #211A2D;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #8E44AD;
+}
+
+.logo {
+    color: #BB86FC;
+    font-size: 2.3rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.tagline {
+    color: #D6C5E8;
+    margin: 5px 0 15px;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #2A2138;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: #F5F0FA;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+}
+
+nav a:hover {
+    color: #BB86FC;
+}
+
+nav a.active {
+    color: #BB86FC;
+    border-bottom: 2px solid #BB86FC;
+    padding-bottom: 5px;
+}
+
+/* Main Content */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+h1, h2, h3 {
+    color: #BB86FC;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+.card {
+    background-color: #251E30;
+    border: 1px solid #49365D;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Images and Media */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+video, audio {
+    max-width: 100%;
+    margin: 10px 0;
+}
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+    background-color: #8E44AD;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #BB86FC;
+    color: #17131F;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #251E30;
+}
+
+th, td {
+    border: 1px solid #59456B;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #49305E;
+    color: white;
+}
+
+/* Forms */
+
+form {
+    background-color: #251E30;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #8E44AD;
+    border-radius: 5px;
+    background-color: #F5F0FA;
+    color: #17131F;
+}
+
+button {
+    background-color: #8E44AD;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #BB86FC;
+    color: #17131F;
+}
+
+/* Footer */
+
+footer {
+    background-color: #211A2D;
+    color: #D6C5E8;
+    text-align: center;
+    padding: 20px;
+    border-top: 3px solid #8E44AD;
+    margin-top: 30px;
+}
+
+/* Homepage Hero Banner */
+
+.hero-banner {
+    background: linear-gradient(135deg, #49305E, #17131F);
+    border: 2px solid #8E44AD;
+    border-radius: 12px;
+    padding: 50px 25px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-content h2 {
+    color: #D6C5E8;
+    font-size: 1.5rem;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+/* Product Gallery */
+
+.product-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.product-gallery .card {
+    text-align: center;
+}
+
+.product-gallery img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 8px;
+}
+
+/* Responsive Layout */
+
+@media screen and (max-width: 650px) {
+    nav a {
+        display: block;
+        margin: 8px;
+    }
+
+    main {
+        padding: 20px 12px;
+    }
+
+    .logo {
+        font-size: 1.8rem;
+    }
+
+    .product-gallery {
+        grid-template-columns: 1fr;
+    }
+}

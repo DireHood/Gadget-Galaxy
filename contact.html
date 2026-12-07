@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Gadget Galaxy
+        Contact Us
+        COP2822 Web Technologies Project
+    -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gadget Galaxy | Contact</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <p class="logo">GG | Gadget Galaxy</p>
+        <p class="tagline">Your Universe of Technology</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="computers.html">Computers</a>
+        <a href="gaming.html">Gaming</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h1>Contact Gadget Galaxy</h1>
+            <p>
+                Have a question or want to learn more about our
+                featured technology? Send us a message using
+                the form below.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Send Us a Message</h2>
+
+            <form id="contactForm">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="topic">What are you contacting us about?</label>
+                <select id="topic" name="topic" required>
+                    <option value="">Select a topic</option>
+                    <option value="computers">Computers</option>
+                    <option value="gaming">Gaming</option>
+                    <option value="products">Products</option>
+                    <option value="general">General Question</option>
+                </select>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message" rows="6"
+                maxlength="500" required></textarea>
+
+<p id="characterCount">0 / 500 characters</p>
+
+                <button type="submit">Submit Message</button>
+
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Other Ways to Reach Us</h2>
+            <p>Email: hello@gadgetgalaxy.example</p>
+            <p>Business Hours: Monday - Friday, 9 AM - 5 PM</p>
+            <p><small>Fictional contact information for this class project.</small></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            This website is for a Web Technologies class, and no products
+            or services are available for purchase.
+        </p>
+        <p>&copy; 2026 Gadget Galaxy</p>
+    </footer>
+
+</body>
+</html>
