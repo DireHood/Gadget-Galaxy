@@ -11,7 +11,14 @@
 body {
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #17131F;
+    background-color: #100D19;
+    background-image:
+        linear-gradient(rgba(12, 7, 25, 0.35), rgba(12, 7, 25, 0.35)),
+        url("images/galaxy background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     color: #F5F0FA;
     line-height: 1.6;
 }
@@ -19,7 +26,7 @@ body {
 /* Header */
 
 header {
-    background-color: #211A2D;
+    background: linear-gradient(135deg, #211A2D, #302044, #17131F);
     padding: 20px;
     text-align: center;
     border-bottom: 3px solid #8E44AD;
@@ -30,6 +37,7 @@ header {
     font-size: 2.3rem;
     font-weight: bold;
     margin: 0;
+    text-shadow: 0 0 15px rgba(187, 134, 252, 0.5);
 }
 
 .tagline {
@@ -40,9 +48,10 @@ header {
 /* Navigation */
 
 nav {
-    background-color: #2A2138;
+    background-color: rgba(42, 33, 56, 0.95);
     padding: 12px;
     text-align: center;
+    border-bottom: 1px solid #49365D;
 }
 
 nav a {
@@ -79,11 +88,12 @@ section {
 }
 
 .card {
-    background-color: #251E30;
-    border: 1px solid #49365D;
+    background: rgba(20, 13, 35, 0.78);
+    border: 1px solid #9B5DE5;
     border-radius: 10px;
     padding: 20px;
     margin-bottom: 20px;
+    box-shadow: 0 0 18px rgba(142, 68, 173, 0.25);
 }
 
 /* Images and Media */
@@ -102,17 +112,20 @@ video, audio {
 
 .button {
     display: inline-block;
-    background-color: #8E44AD;
+    background: linear-gradient(135deg, #8E44AD, #7136A0);
     color: white;
     padding: 10px 18px;
     border-radius: 6px;
     text-decoration: none;
     font-weight: bold;
+    border: 1px solid #BB86FC;
+    transition: background-color 0.2s, box-shadow 0.2s;
 }
 
 .button:hover {
-    background-color: #BB86FC;
+    background: #BB86FC;
     color: #17131F;
+    box-shadow: 0 0 15px rgba(187, 134, 252, 0.45);
 }
 
 /* Tables */
@@ -121,7 +134,7 @@ table {
     width: 100%;
     border-collapse: collapse;
     margin: 20px 0;
-    background-color: #251E30;
+    background-color: rgba(37, 30, 48, 0.95);
 }
 
 th, td {
@@ -138,9 +151,10 @@ th {
 /* Forms */
 
 form {
-    background-color: #251E30;
+    background-color: rgba(37, 30, 48, 0.95);
     padding: 20px;
     border-radius: 10px;
+    border: 1px solid #69458A;
 }
 
 label {
@@ -176,7 +190,7 @@ button:hover {
 /* Footer */
 
 footer {
-    background-color: #211A2D;
+    background: linear-gradient(135deg, #211A2D, #302044, #17131F);
     color: #D6C5E8;
     text-align: center;
     padding: 20px;
@@ -187,17 +201,22 @@ footer {
 /* Homepage Hero Banner */
 
 .hero-banner {
-    background: linear-gradient(135deg, #49305E, #17131F);
+    background:
+        radial-gradient(ellipse at 20% 30%, rgba(142, 68, 173, 0.65), transparent 45%),
+        radial-gradient(ellipse at 80% 70%, rgba(44, 72, 145, 0.55), transparent 45%),
+        linear-gradient(135deg, #302044, #17131F 65%, #211A35);
     border: 2px solid #8E44AD;
     border-radius: 12px;
     padding: 50px 25px;
     margin-bottom: 30px;
     text-align: center;
+    box-shadow: 0 0 25px rgba(142, 68, 173, 0.25);
 }
 
 .hero-content h1 {
     font-size: 2.5rem;
     margin-bottom: 10px;
+    text-shadow: 0 0 15px rgba(187, 134, 252, 0.45);
 }
 
 .hero-content h2 {
@@ -247,4 +266,227 @@ footer {
     .product-gallery {
         grid-template-columns: 1fr;
     }
+}
+
+
+/* Computers Page Theme */
+
+.computers-page h1,
+.computers-page h2,
+.computers-page h3 {
+    color: #8CCBFF;
+}
+
+.computers-page .card {
+    background: rgba(12, 25, 43, 0.82);
+    border: 1px solid #579BCB;
+    box-shadow: 0 0 18px rgba(75, 160, 220, 0.22);
+}
+
+.computers-page .button {
+    background: linear-gradient(135deg, #286A9C, #438FC2);
+    border: 1px solid #8CCBFF;
+}
+
+.computers-page .button:hover {
+    background: #8CCBFF;
+    color: #101725;
+    box-shadow: 0 0 15px rgba(140, 203, 255, 0.45);
+}
+
+.computers-page header {
+    border-bottom-color: #579BCB;
+}
+
+.computers-page nav a:hover,
+.computers-page nav a.active {
+    color: #8CCBFF;
+}
+
+.computers-page footer {
+    border-top-color: #579BCB;
+}
+
+/* Gaming Page Theme */
+
+.gaming-page h1,
+.gaming-page h2,
+.gaming-page h3 {
+    color: #D6A3FF;
+}
+
+.gaming-page .card {
+    background: rgba(30, 12, 43, 0.84);
+    border: 1px solid #B45CFF;
+    box-shadow: 0 0 18px rgba(180, 92, 255, 0.28);
+}
+
+.gaming-page .button {
+    background: linear-gradient(135deg, #7026A8, #A83DDB);
+    border: 1px solid #D6A3FF;
+}
+
+.gaming-page .button:hover {
+    background: #D6A3FF;
+    color: #171020;
+    box-shadow: 0 0 15px rgba(214, 163, 255, 0.5);
+}
+
+.gaming-page header {
+    border-bottom-color: #B45CFF;
+}
+
+.gaming-page nav a:hover,
+.gaming-page nav a.active {
+    color: #D6A3FF;
+}
+
+.gaming-page footer {
+    border-top-color: #B45CFF;
+}
+
+/* Products Page Theme */
+
+.products-page h1,
+.products-page h2,
+.products-page h3 {
+    color: #70E8E0;
+}
+
+.products-page .card {
+    background: rgba(8, 32, 38, 0.84);
+    border: 1px solid #36CFC5;
+    box-shadow: 0 0 18px rgba(54, 207, 197, 0.22);
+}
+
+.products-page .button {
+    background: linear-gradient(135deg, #087F8C, #16B8B0);
+    border: 1px solid #70E8E0;
+}
+
+.products-page .button:hover {
+    background: #70E8E0;
+    color: #102326;
+    box-shadow: 0 0 15px rgba(112, 232, 224, 0.45);
+}
+
+.products-page header {
+    border-bottom-color: #36CFC5;
+}
+
+.products-page nav a:hover,
+.products-page nav a.active {
+    color: #70E8E0;
+}
+
+.products-page footer {
+    border-top-color: #36CFC5;
+}
+
+/* Products Comparison Table */
+
+.products-page table th {
+    background-color: rgba(8, 127, 140, 0.85);
+    color: #FFFFFF;
+}
+
+.products-page table td {
+    border-color: rgba(54, 207, 197, 0.4);
+}
+
+.products-page table tr:nth-child(even) {
+    background-color: rgba(54, 207, 197, 0.08);
+}
+
+/* About Us Page Theme */
+
+.about-page h1,
+.about-page h2,
+.about-page h3 {
+    color: #FFD580;
+}
+
+.about-page .card {
+    background: rgba(38, 27, 12, 0.84);
+    border: 1px solid #D9A441;
+    box-shadow: 0 0 18px rgba(217, 164, 65, 0.22);
+}
+
+.about-page .button {
+    background: linear-gradient(135deg, #956515, #C28B25);
+    border: 1px solid #FFD580;
+}
+
+.about-page .button:hover {
+    background: #FFD580;
+    color: #241A0C;
+    box-shadow: 0 0 15px rgba(255, 213, 128, 0.45);
+}
+
+.about-page header {
+    border-bottom-color: #D9A441;
+}
+
+.about-page nav a:hover,
+.about-page nav a.active {
+    color: #FFD580;
+}
+
+.about-page footer {
+    border-top-color: #D9A441;
+}
+
+/* Contact Page Theme */
+
+.contact-page h1,
+.contact-page h2,
+.contact-page h3 {
+    color: #FF9EDB;
+}
+
+.contact-page .card {
+    background: rgba(39, 13, 34, 0.84);
+    border: 1px solid #E85DB5;
+    box-shadow: 0 0 18px rgba(232, 93, 181, 0.25);
+}
+
+.contact-page button {
+    background: linear-gradient(135deg, #A82778, #E052AA);
+    border: 1px solid #FF9EDB;
+    color: #FFFFFF;
+}
+
+.contact-page button:hover {
+    background: #FF9EDB;
+    color: #281022;
+    box-shadow: 0 0 15px rgba(255, 158, 219, 0.45);
+}
+
+.contact-page header {
+    border-bottom-color: #E85DB5;
+}
+
+.contact-page nav a:hover,
+.contact-page nav a.active {
+    color: #FF9EDB;
+}
+
+.contact-page footer {
+    border-top-color: #E85DB5;
+}
+
+/* Contact Form Styling */
+
+.contact-page input,
+.contact-page select,
+.contact-page textarea {
+    border: 1px solid #E85DB5;
+    background-color: rgba(20, 10, 25, 0.9);
+    color: #FFFFFF;
+}
+
+.contact-page input:focus,
+.contact-page select:focus,
+.contact-page textarea:focus {
+    outline: 2px solid #FF9EDB;
 }
